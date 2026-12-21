@@ -1,0 +1,46 @@
+{
+  "version": "4.5.6.5",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "rack_ear",
+      "points": [
+        [
+          261.980573350868,
+          1650.2339670820743
+        ],
+        [
+          458.7731950539271,
+          2093.0352302511424
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "rack_ear",
+      "points": [
+        [
+          4354.084967320261,
+          1571.7647058823532
+        ],
+        [
+          4582.1768562497455,
+          1996.910952786912
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    }
+  ],
+  "imagePath": "3.jpg",
+  "imageData": null,
+  "imageHeight": 3648,
+  "imageWidth": 5472
+}

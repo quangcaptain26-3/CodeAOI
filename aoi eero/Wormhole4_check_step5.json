@@ -1,0 +1,118 @@
+{
+  "version": "4.5.6.5",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "screw",
+      "points": [
+        [
+          3997.872340425532,
+          125.69310122501614
+        ],
+        [
+          4084.2553191489365,
+          208.0335267569311
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "screw",
+      "points": [
+        [
+          3359.5744680851058,
+          118.24629271437783
+        ],
+        [
+          3451.0638297872338,
+          214.9838813668602
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "screw",
+      "points": [
+        [
+          2721.2765957446804,
+          120.37395228884594
+        ],
+        [
+          2815.3119497968896,
+          212.1586530082755
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "screw",
+      "points": [
+        [
+          2079.787234042553,
+          128.88459058671828
+        ],
+        [
+          2166.549538011095,
+          213.491591015746
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "screw",
+      "points": [
+        [
+          1437.2340425531913,
+          133.13990973565444
+        ],
+        [
+          1530.3125855227897,
+          216.2621783801221
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "screw",
+      "points": [
+        [
+          789.793609447115,
+          141.79814187097512
+        ],
+        [
+          884.0425531914893,
+          225.69310122501628
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    }
+  ],
+  "imagePath": "5.jpg",
+  "imageData": null,
+  "imageHeight": 3648,
+  "imageWidth": 5472
+}

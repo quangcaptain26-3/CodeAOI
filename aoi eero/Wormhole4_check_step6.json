@@ -1,0 +1,82 @@
+{
+  "version": "4.5.6.5",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "screw",
+      "points": [
+        [
+          4040.5428418523034,
+          3190.189969655444
+        ],
+        [
+          4141.854788292128,
+          3292.980838712296
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "screw",
+      "points": [
+        [
+          804.0869565217391,
+          3250.086956521739
+        ],
+        [
+          912.4101745764146,
+          3350.1164545563524
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "screw",
+      "points": [
+        [
+          1888.8695652173913,
+          3243.5652173913045
+        ],
+        [
+          1986.695652173913,
+          3334.8695652173915
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "screw",
+      "points": [
+        [
+          2975.7418088415593,
+          3216.7152479198517
+        ],
+        [
+          3070.513498152885,
+          3314.485527544351
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    }
+  ],
+  "imagePath": "6.jpg",
+  "imageData": null,
+  "imageHeight": 3648,
+  "imageWidth": 5472
+}
