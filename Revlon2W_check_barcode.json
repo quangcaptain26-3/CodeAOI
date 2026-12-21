@@ -1,0 +1,226 @@
+{
+  "version": "4.5.6.5",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "label",
+      "points": [
+        [
+          1295.4103220803463,
+          2261.6057051617577
+        ],
+        [
+          1989.3734335839604,
+          2493.4335839598994
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "marking",
+      "points": [
+        [
+          2248.3179723502303,
+          1519.3917050691243
+        ],
+        [
+          3116.0599078341015,
+          2025.84331797235
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "screw",
+      "points": [
+        [
+          1001.5873015873017,
+          108.57142857142858
+        ],
+        [
+          1181.5873015873017,
+          277.46031746031747
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "screw",
+      "points": [
+        [
+          2138.412698412699,
+          106.66666666666666
+        ],
+        [
+          2333.968253968254,
+          288.88888888888886
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "screw",
+      "points": [
+        [
+          2989.5238095238096,
+          535.5555555555555
+        ],
+        [
+          3147.3015873015875,
+          706.6666666666666
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "screw",
+      "points": [
+        [
+          1968.571428571429,
+          1109.5238095238096
+        ],
+        [
+          2144.1269841269846,
+          1269.5238095238096
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "screw",
+      "points": [
+        [
+          1142.8571428571431,
+          2175.555555555556
+        ],
+        [
+          1318.4126984126985,
+          2342.222222222222
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "net",
+      "points": [
+        [
+          1335.2380952380956,
+          1556.1904761904761
+        ],
+        [
+          1977.4603174603178,
+          2129.523809523809
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "footpad",
+      "points": [
+        [
+          1080.634920634921,
+          2533.3333333333335
+        ],
+        [
+          1425.0793650793653,
+          2711.111111111111
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "footpad",
+      "points": [
+        [
+          2824.761904761905,
+          2511.428571428572
+        ],
+        [
+          3175.873015873016,
+          2689.2063492063494
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "screw",
+      "points": [
+        [
+          2849.52380952381,
+          2382.222222222222
+        ],
+        [
+          3036.190476190476,
+          2542.222222222222
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "warn",
+      "points": [
+        [
+          2273.2857142857138,
+          2262.9999999999995
+        ],
+        [
+          2544.7142857142853,
+          2562.9999999999995
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    }
+  ],
+  "imagePath": "bot2.jpg",
+  "imageData": null,
+  "imageHeight": 2748,
+  "imageWidth": 3840
+}

@@ -1,0 +1,136 @@
+{
+  "version": "4.5.6.5",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "1",
+      "points": [
+        [
+          813.7895437895436,
+          2261.3867243867244
+        ],
+        [
+          1045.6410256410254,
+          2567.4358974358965
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "2",
+      "points": [
+        [
+          1007.296037296037,
+          2250.5128205128203
+        ],
+        [
+          1219.417249417249,
+          2571.7249417249423
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "3",
+      "points": [
+        [
+          1187.762237762237,
+          2239.6037296037293
+        ],
+        [
+          1398.974358974359,
+          2584.1025641025635
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "4",
+      "points": [
+        [
+          1408.974358974359,
+          2227.4358974358965
+        ],
+        [
+          1818.974358974359,
+          2590.7692307692305
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "5",
+      "points": [
+        [
+          1835.804195804195,
+          2203.7062937062938
+        ],
+        [
+          2225.641025641026,
+          2590.7692307692305
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "6",
+      "points": [
+        [
+          2217.8787878787884,
+          2263.403263403263
+        ],
+        [
+          2825.641025641026,
+          2597.4358974358975
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    },
+    {
+      "label": "model",
+      "points": [
+        [
+          646.5687645687644,
+          1432.2377622377612
+        ],
+        [
+          2924.7692307692314,
+          2732.8205128205127
+        ]
+      ],
+      "group_id": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "rotation_angle": 0,
+      "masked": false
+    }
+  ],
+  "imagePath": "XE01.jpg",
+  "imageData": null,
+  "imageHeight": 3648,
+  "imageWidth": 5472
+}
